@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* @import "tailwindcss/base"; */
+/* @import "tailwindcss/components"; */
+@import "tailwindcss/utilities";
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #333;
+}
+
+#app {
+  min-height: 100vh;
+  background: linear-gradient(95deg, #2E1661 50%, #FF0069 100%);
+}
+
+button:hover {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  transform: scale(1.05);
+}
