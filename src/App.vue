@@ -1,5 +1,5 @@
 <template>
-  <div class="app">
+  <div class="app slide-up">
     <NavBar />
     <router-view />
     <Footer />
@@ -24,4 +24,19 @@
     box-sizing: border-box;
     color: white;
   }
+
+  @keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 1.0s ease-out forwards;
+}
 </style>
